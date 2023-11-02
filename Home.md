@@ -1,6 +1,6 @@
 We Love Web Notes
 
-# 19 september<br>toegankelijkheis presentatie
+# 19 september<br>toegankelijkheid presentatie
 
 aantekeningen
 
