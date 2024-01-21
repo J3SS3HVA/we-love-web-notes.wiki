@@ -54,3 +54,58 @@ Feedback.invalid.color
  
 Component
 Textbox.invalid.border-color
+
+# 19 Januari
+
+[vrijdag 13:34] Jesse Leeuwerink
+Fenna de wilde 
+Frond ender bij bakken en baeck
+ 
+Main project phantom. Iets dat werkt met crypto en alles daarvan bij elkaar houd
+ 
+Werken voor phantom
+Nexjs + typescript
+ 
+Emotions
+ 
+Vercel
+ 
+Sanity
+Headless csm
+ 
+ 
+Framermotion
+Animatie libary voor react
+ 
+ 
+ 
+ACCES
+ 
+focus state focus-visible,
+ 
+ARIA
+ aria-label word gebruikt als label voor elementen die geen zichtbare label heeft
+ 
+aria control koppelt een bedienings element
+ 
+aria-expanded laat zien een element kan collapsen bijv burger menu true en false
+ 
+aria-live verteld de screen reader om dynamic changes aan te kondigen en heeft 3 waardes
+off polite en assertive,
+ 
+ 
+Carousels container moet een role region hebben eof section element
+ook aria-role description="carousel" en een aria-labelldby
+ 
+For slides you can use aria-label 1-3 om current slide aan te geven.
+ 
+Als slude niet current is dan moet je arialabel hidden = true doen.,
+ 
+ 
+Kleuren contrasplugins voor figma die cobtrast kan beoordelen
+ 
+Text width max 60ch voor p
+ 
+alt, beschrijving voor afbeeldingen voor mensen die het niet duidelijk kunnen zien
+ 
+Bij span elementen een role button erbij zetten
