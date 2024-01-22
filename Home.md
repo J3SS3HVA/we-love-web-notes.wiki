@@ -55,7 +55,7 @@ Feedback.invalid.color
 Component
 Textbox.invalid.border-color
 
-# 19 Januari baken
+# 19 Januari Fenna de wilde  bakken & baeck
 
 [vrijdag 13:34] Jesse Leeuwerink
 Fenna de wilde 
