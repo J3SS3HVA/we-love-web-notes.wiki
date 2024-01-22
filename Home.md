@@ -7,7 +7,7 @@ aantekeningen
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/18db5c8f-388b-4e64-a071-df541277587e">
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/f00680da-bc07-40c2-bdf6-37450af49ed3">
 
-# 24 november<br>Design system
+# 24 november<br>Design system Yolijn van der kolk
 
 aantekeningen (met telefoon)
 
@@ -55,11 +55,11 @@ Feedback.invalid.color
 Component
 Textbox.invalid.border-color
 
-# 19 Januari
+# 19 Januari baken
 
 [vrijdag 13:34] Jesse Leeuwerink
 Fenna de wilde 
-Frond ender bij bakken en baeck
+Frond ender bij bakken & baeck
  
 Main project phantom. Iets dat werkt met crypto en alles daarvan bij elkaar houd
  
