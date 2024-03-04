@@ -109,3 +109,11 @@ Text width max 60ch voor p
 alt, beschrijving voor afbeeldingen voor mensen die het niet duidelijk kunnen zien
  
 Bij span elementen een role button erbij zetten
+
+# 19 februari Simon Designer en developer
+
+<img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/2729c2a3-57c2-4a33-8b4c-c0b07c2e802f"
+<img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/51d3e5c0-7a0e-4e74-bda1-ac9b5204c556"
+<img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/7e885315-fb82-48ce-9c89-20acc08f4c5b"
+
+
