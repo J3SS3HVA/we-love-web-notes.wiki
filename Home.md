@@ -1,13 +1,14 @@
 We Love Web Notes
+# 1ste semester
 
-# 19 september<br>toegankelijkheid presentatie
+## 19 september<br>toegankelijkheid presentatie
 
 aantekeningen
 
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/18db5c8f-388b-4e64-a071-df541277587e">
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/f00680da-bc07-40c2-bdf6-37450af49ed3">
 
-# 24 november<br>Design system Yolijn van der kolk
+## 24 november<br>Design system Yolijn van der kolk
 
 aantekeningen (met telefoon)
 
@@ -55,7 +56,7 @@ Feedback.invalid.color
 Component
 Textbox.invalid.border-color
 
-# 19 Januari Fenna de wilde  bakken & baeck
+## 19 Januari Fenna de wilde  bakken & baeck
 
 [vrijdag 13:34] Jesse Leeuwerink
 Fenna de wilde 
@@ -110,7 +111,12 @@ alt, beschrijving voor afbeeldingen voor mensen die het niet duidelijk kunnen zi
  
 Bij span elementen een role button erbij zetten
 
-# 19 februari Simon Designer en developer
+
+***
+
+# 2de semester
+
+## 19 februari Simon Designer en developer
 
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/2729c2a3-57c2-4a33-8b4c-c0b07c2e802f">
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/51d3e5c0-7a0e-4e74-bda1-ac9b5204c556">
