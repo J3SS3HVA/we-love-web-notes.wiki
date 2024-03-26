@@ -122,4 +122,7 @@ Bij span elementen een role button erbij zetten
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/51d3e5c0-7a0e-4e74-bda1-ac9b5204c556">
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/7e885315-fb82-48ce-9c89-20acc08f4c5b">
 
+# 15 Maart Justus Digital gardening
+
+<img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/03ea4cc9-cfee-4ded-9a20-88bbb1f1539f">
 
