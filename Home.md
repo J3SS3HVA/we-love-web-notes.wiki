@@ -126,3 +126,73 @@ Bij span elementen een role button erbij zetten
 
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/03ea4cc9-cfee-4ded-9a20-88bbb1f1539f">
 
+
+
+26 april bug or feature van Gen Boagaert
+
+GWEN BOAGAERT:
+ 
+DIGITAL DESIGN EN DEVELOPMENT
+ 
+Agestudeerd in amsterdam
+ 
+werkt bij antinomy
+ 
+`1. TECH STACK:`
+ 
+FRAMWORK: VUE/NUXT OF REACT
+ 
+DATOCMS OF SANITY OF PRISMIC
+ 
+NETLIFY OF VERCEL
+ 
+SHOPIFY
+ 
+GSAP
+ 
+<hr> 
+`2. CREATIVE DEVELOPMENT`
+ 
+CASE STUDIES
+ 
+`1. CHAINZOKU`
+ 
+INTERACTIEVE KAART.
+ 
+MOBILE:EIGEN CHALLANGES
+ 
+`2. 404`
+ 
+4444 dom elementen
+Peformance drop door overload
+Fake it til you make it
+ 
+`3. Pearl`
+ 
+Expirimenteren is leren
+ 
+Shader effects
+`4. IAAH`
+
+
+<hr>
+ACCESIBILITY
+ 
+VALLEN EN OPSTAAN
+TIJD VOOR EXPIRIMENTEREN
+ 
+PACKAGE: CONTRAST.ISACCESIBLE()
+WCAG
+ 
+ACCESIBILITY PEECEPTUAL
+CONTRAST ALGORITHM
+PRECEIVED CONTRAST
+
+
+TAKE AWAY:
+ 
+UNIEKE UITDAGINGEN
+ 
+SAMMENWERKEN
+JE LEERT IEDEREKEER WAT BIJ
+
