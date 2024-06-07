@@ -199,7 +199,7 @@ JE LEERT IEDEREKEER WAT BIJ
 
 # 24 mei Sanne Swaggerman spotify
 
-## intro 
+**intro**
 Van studeren naar een project met miljoenen gebruikers:
  
 STUDIE
@@ -213,7 +213,7 @@ Naturalis
 Spotify
 Desktop en webplayer
  
-## 01 wat is jouw droom baan
+**01 wat is jouw droom baan**
  
 Wat vindik leuk:
 .ui bouwen
@@ -223,7 +223,7 @@ Wat vindik leuk:
  
 . Bedenk wat je leuk vind
  
-## 02 baan zoeken
+**02 baan zoeken**
  
 . Voelde onmogelijk
 . Welk product gebruik ik graag
@@ -234,7 +234,7 @@ Wat vindik leuk:
 . 1cv voor meerdere sollicitaties
  
  
-## 03 interviews
+**03 interviews**
  
 . Cv screening
 . Gesprek om ervaring en baan te      bespreken
@@ -254,7 +254,7 @@ Big tech
  
  
  
-## 04 je eerste baan
+**04 je eerste baan**
  
 . Aanbod
 . Imposter syndrome
@@ -264,34 +264,34 @@ Big tech
 . Tijdneme = minder vaak oplossing herzien
 . Tegenslagen
  
-## 05 studie vs werk
+**05 studie vs werk**
  
 . Accesibility
 . Your libary toegankelijk maken
 . Gebruikers jouw product zien gebruiken
  
-## 06 meningen
+**06 meningen**
  
 . Omgaan met meningen
 . Negativiteit
 
-## 07 pragmatiek
+**07 pragmatiek**
  
 . Realistich, logisch keuzes voor project
  
-## 08 zelfstandigheid
+**08 zelfstandigheid**
  
 . Criteria
 . Jij zorgt voor duidelijkheid
 . Aangeven als je hulp nodig hebt
  
-## 09 expert
+**09 expert**
  
 . Je blijft altijd leren
 . Vragen worden aan jouw gesteld
 . Jij bent de expert
  
-## 010 software engineer
+**010 software engineer**
  
 . Geen van deze punten ging over programeren
   'Communicatie
