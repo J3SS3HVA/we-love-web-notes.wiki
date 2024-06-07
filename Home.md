@@ -214,6 +214,7 @@ Naturalis
 Spotify
 Desktop en webplayer
 <hr>
+
 **01 wat is jouw droom baan**
  
 Wat vindik leuk:
@@ -224,6 +225,7 @@ Wat vindik leuk:
  
 . Bedenk wat je leuk vind
 <hr> 
+
 **02 baan zoeken**
  
 . Voelde onmogelijk
@@ -234,6 +236,7 @@ Wat vindik leuk:
 . Kost tijd
 . 1cv voor meerdere sollicitaties
 <hr>
+
 **03 interviews**
  
 . Cv screening
@@ -268,27 +271,32 @@ Big tech
 . Your libary toegankelijk maken
 . Gebruikers jouw product zien gebruiken
 <hr>
+
 **06 meningen**
  
 . Omgaan met meningen
 . Negativiteit
 <hr>
+
 **07 pragmatiek**
  
 . Realistich, logisch keuzes voor project
 <hr>
+
 **08 zelfstandigheid**
  
 . Criteria
 . Jij zorgt voor duidelijkheid
 . Aangeven als je hulp nodig hebt
 <hr>
+
 **09 expert**
  
 . Je blijft altijd leren
 . Vragen worden aan jouw gesteld
 . Jij bent de expert
 <hr>
+
 **010 software engineer**
  
 . Geen van deze punten ging over programeren
