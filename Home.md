@@ -197,3 +197,108 @@ UNIEKE UITDAGINGEN
 SAMMENWERKEN
 JE LEERT IEDEREKEER WAT BIJ
 
+# 24 mei Sanne Swaggerman spotify
+
+## intro 
+Van studeren naar een project met miljoenen gebruikers:
+ 
+STUDIE
+Studie comm and multi media design
+Human center multi media
+ 
+Q42
+Rijksmuseum
+Naturalis
+ 
+Spotify
+Desktop en webplayer
+ 
+## 01 wat is jouw droom baan
+ 
+Wat vindik leuk:
+.ui bouwen
+.design bouwen
+.prototypes
+.internal tooling
+ 
+. Bedenk wat je leuk vind
+ 
+## 02 baan zoeken
+ 
+. Voelde onmogelijk
+. Welk product gebruik ik graag
+. Job page van bedrijven zelf
+ 
+. Zorg voor een goede cv
+. Kost tijd
+. 1cv voor meerdere sollicitaties
+ 
+ 
+## 03 interviews
+ 
+. Cv screening
+. Gesprek om ervaring en baan te      bespreken
+ 
+Agencies
+. Thuis programmeer opdracht
+. Soms laatste ronden, bijv meeloopdag
+ 
+ 
+Big tech
+. Live coding interview
+.laatste ronde
+  ' 3/4 live coding interview
+  'System design
+  'Behavioral interview
+.veel animo
+ 
+ 
+ 
+## 04 je eerste baan
+ 
+. Aanbod
+. Imposter syndrome
+. Wat is productief
+  'Vooral heel veel code type
+  'Uitzoeken wat er gebouwd moet worden
+. Tijdneme = minder vaak oplossing herzien
+. Tegenslagen
+ 
+## 05 studie vs werk
+ 
+. Accesibility
+. Your libary toegankelijk maken
+. Gebruikers jouw product zien gebruiken
+ 
+## 06 meningen
+ 
+. Omgaan met meningen
+. Negativiteit
+
+## 07 pragmatiek
+ 
+. Realistich, logisch keuzes voor project
+ 
+## 08 zelfstandigheid
+ 
+. Criteria
+. Jij zorgt voor duidelijkheid
+. Aangeven als je hulp nodig hebt
+ 
+## 09 expert
+ 
+. Je blijft altijd leren
+. Vragen worden aan jouw gesteld
+. Jij bent de expert
+ 
+## 010 software engineer
+ 
+. Geen van deze punten ging over programeren
+  'Communicatie
+ 
+. Hulp vragen aan collegas
+. Nooit uitgeleerd
+. Iedereen is begonnen zoals jij.
+ 
+. Werk is ook vooral heel leuk
+. Aan een product werken wat ik al gebruikte
