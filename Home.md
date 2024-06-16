@@ -308,3 +308,162 @@ Big tech
  
 . Werk is ook vooral heel leuk
 . Aan een product werken wat ik al gebruikte
+
+
+#  14 juni Lunch session: Jad joubran
+ 
+**1. Build your bussiness your way **
+ 
+_WHAT DO I DO _
+ 
+web performance 
+ 
+_WHAT DO I DO FOR FUN? _
+ 
+jad of all trades
+ 
+**AIM **
+ 
+Share my solopreneurship journey building 
+ 
+Present an alternative approach for building a company 
+ 
+You shouldnt agree with everything i say 
+ 
+Take your own expirience
+ 
+**BACK THEN THEY ONLY TEACHES OLD JAVASCRIPT**
+ 
+3 months to build an mvp 
+ 
+Test the essence of your idea 
+ 
+Focus on your value 
+ 
+Try to stick to this rule as musch as possible
+
+**LOOKING BACK AT 2019 **
+ 
+basic website with basic js courses. 
+ 
+Redisgn to make eacht subject a some sorft of card you can open
+ 
+**NEW BUSINESS **
+ 
+interes skills 
+ 
+Find a demand 
+ 
+mvp 
+ 
+**MARKETING **
+ 
+dont pay for ads early on 
+ 
+You dont know your customers 
+ 
+Never pay for ads
+  
+**HOW I RUN MY COMPANY **
+ 
+dont follow typical silicon valley model 
+ 
+Many things that i shaelre are wrong in the bussiness world 
+ 
+Pick what resonates with you 
+ 
+Each upsides has its down side 
+ 
+**MARKETING **
+ 
+try to make things cheaper than its actual value
+ 
+**GROWTH **
+ 
+things that are most importand is that you spend money on quality. Se that as a priority 
+ 
+**FINANCIAL. **
+ 
+dont make everything expensive, other competiters have a burn rate of 1 million dollars per month. 
+ 
+Make a free trial to give the user a view of how the payed version looks like
+ 
+**VALUES **
+ 
+make sure you focus on the quality 
+ 
+Dont do any shady tricks to make money quickly. Things like no timerd or black friday 
+ 
+**VALUES(PERSONAL)**
+ 
+not everyone will be statisfied but focus on what most people think 
+ 
+**HOW CAN I START MY OWN COMPANY **
+ 
+imposter syndrome: insecurity about self skills 
+ 
+Finding a balance: things like knowing that it is a cycle 
+ 
+**HOW CAN YOU CAN COMPETE WITH BIG COMPANIES. **
+ 
+start smallstay lean:gather feedback for example 
+ 
+**CAPTITALISE ON YOUR STRENGTH **
+ 
+use all the things youre good at 
+ 
+Realise there is no perfectiom
+ 
+
+_PART 2 How can we learn more efficiently?:_
+ 
+ 
+**WHATS INVOLVED IN LEARNING **
+ 
+aquire info 
+ 
+Attempt solutions 
+ 
+Making mistakes 
+ 
+Drawing conclusion 
+ 
+Taking breaks 
+ 
+Receive feedback 
+ 
+Self assesments 
+ 
+Goals 
+ 
+Seeking help when needed 
+ 
+Taking long breaks 
+ 
+AND IN THE LONG TERM 
+ 
+reflect problems 
+ 
+Stay motivated 
+ 
+Managing stress 
+ 
+Revising understanding 
+ 
+Managing time effectively 
+ 
+Using diverse resources 
+ 
+Collaboratong with others 
+ 
+Celebrating achievements 
+ 
+Taking notes 
+ 
+Teaching others 
+ 
+**WHY TEACHING IS HARD **
+ 
+You forget about lower layers if you dont have to think about them 
+ 
+It may require empathy
