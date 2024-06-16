@@ -314,11 +314,11 @@ Big tech
  
 **1. Build your bussiness your way**
  
-_WHAT DO I DO _
+_WHAT DO I DO_
  
 web performance 
  
-_WHAT DO I DO FOR FUN? _
+_WHAT DO I DO FOR FUN?_
  
 jad of all trades
  
