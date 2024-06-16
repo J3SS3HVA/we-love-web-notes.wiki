@@ -116,7 +116,7 @@ Bij span elementen een role button erbij zetten
 
 # 2de semester
 
-## 19 februari Simon Designer en developer
+## 19 februari Simon Riisnæs Dagfinrud — NOKO
 
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/2729c2a3-57c2-4a33-8b4c-c0b07c2e802f">
 <img width="500" alt="" src="https://github.com/J3SS3HVA/we-love-web-notes/assets/144009667/51d3e5c0-7a0e-4e74-bda1-ac9b5204c556">
