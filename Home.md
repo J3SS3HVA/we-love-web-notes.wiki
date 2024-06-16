@@ -312,7 +312,7 @@ Big tech
 
 #  14 juni Lunch session: Jad joubran
  
-**1. Build your bussiness your way **
+**1. Build your bussiness your way**
  
 _WHAT DO I DO _
  
@@ -322,7 +322,7 @@ _WHAT DO I DO FOR FUN? _
  
 jad of all trades
  
-**AIM **
+**AIM**
  
 Share my solopreneurship journey building 
  
@@ -348,7 +348,7 @@ basic website with basic js courses.
  
 Redisgn to make eacht subject a some sorft of card you can open
  
-**NEW BUSINESS **
+**NEW BUSINESS**
  
 interes skills 
  
@@ -356,7 +356,7 @@ Find a demand
  
 mvp 
  
-**MARKETING **
+**MARKETING**
  
 dont pay for ads early on 
  
@@ -364,7 +364,7 @@ You dont know your customers
  
 Never pay for ads
   
-**HOW I RUN MY COMPANY **
+**HOW I RUN MY COMPANY**
  
 dont follow typical silicon valley model 
  
@@ -374,21 +374,21 @@ Pick what resonates with you
  
 Each upsides has its down side 
  
-**MARKETING **
+**MARKETING**
  
 try to make things cheaper than its actual value
  
-**GROWTH **
+**GROWTH**
  
 things that are most importand is that you spend money on quality. Se that as a priority 
  
-**FINANCIAL. **
+**FINANCIAL.**
  
 dont make everything expensive, other competiters have a burn rate of 1 million dollars per month. 
  
 Make a free trial to give the user a view of how the payed version looks like
  
-**VALUES **
+**VALUES**
  
 make sure you focus on the quality 
  
@@ -398,17 +398,17 @@ Dont do any shady tricks to make money quickly. Things like no timerd or black f
  
 not everyone will be statisfied but focus on what most people think 
  
-**HOW CAN I START MY OWN COMPANY **
+**HOW CAN I START MY OWN COMPANY**
  
 imposter syndrome: insecurity about self skills 
  
 Finding a balance: things like knowing that it is a cycle 
  
-**HOW CAN YOU CAN COMPETE WITH BIG COMPANIES. **
+**HOW CAN YOU CAN COMPETE WITH BIG COMPANIES.**
  
 start smallstay lean:gather feedback for example 
  
-**CAPTITALISE ON YOUR STRENGTH **
+**CAPTITALISE ON YOUR STRENGTH**
  
 use all the things youre good at 
  
@@ -418,7 +418,7 @@ Realise there is no perfectiom
 _PART 2 How can we learn more efficiently?:_
  
  
-**WHATS INVOLVED IN LEARNING **
+**WHATS INVOLVED IN LEARNING**
  
 aquire info 
  
@@ -462,7 +462,7 @@ Taking notes
  
 Teaching others 
  
-**WHY TEACHING IS HARD **
+**WHY TEACHING IS HARD**
  
 You forget about lower layers if you dont have to think about them 
  
