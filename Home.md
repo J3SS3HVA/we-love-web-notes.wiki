@@ -342,7 +342,7 @@ Focus on your value
  
 Try to stick to this rule as musch as possible
 
-**LOOKING BACK AT 2019 **
+**LOOKING BACK AT 2019**
  
 basic website with basic js courses. 
  
